@@ -1,0 +1,6 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Exceeds GitHub's 100 MB per-file limit (302 MB) — push it with Git LFS or keep it out
+certificate/Introduction video legacy.mp4
