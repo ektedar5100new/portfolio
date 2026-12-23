@@ -13,3 +13,4 @@ computer vision and production backends. Industry experience at Shimadzu (Kyoto)
 Live: https://ektedar225.github.io/i/
 
 Contact: b23ch1017@iitj.ac.in
+# portfolio
